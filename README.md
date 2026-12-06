@@ -101,7 +101,7 @@ python -m http.server 8000
    ```
 2. No repositório: **Settings → Pages**.
 3. Em *Source*, selecione **Deploy from a branch** → branch `main` → pasta `/ (root)`.
-4. Salve. O site ficará em `https://SEU_USUARIO.github.io/SEU_REPO/`.
+4. Salve. O site ficará em `https://arthuryx06.github.io/sabado-com-proposito/`.
 
 > **Segurança antes do primeiro commit:** o `.gitignore` exclui `projeto/` (fontes e **PDFs pagos**), `assets/images/original/`, `.env`, `.env.*`, `*.key`, `*.pem` e `secrets.*`. Antes de rodar `git add .`, confirme com `git status` que nenhum desses arquivos aparece. Nunca coloque chaves secretas em `js/config.js` — ele é público.
 
@@ -112,11 +112,13 @@ Em **Settings → Pages → Custom domain**, informe seu domínio e configure o 
 
 ---
 
-## 6. Publicando com domínio próprio (sem o usuário do GitHub no link)
+## 6. Endereço de publicação (GitHub Pages)
 
-O site já está configurado para o domínio **`https://osabadocomproposito.com.br/`**. Ao configurar esse domínio no GitHub Pages, o endereço público será exatamente `https://osabadocomproposito.com.br/` — **sem aparecer `usuario.github.io`**.
+Como não há domínio próprio contratado, o site é publicado no endereço padrão do GitHub Pages:
 
-O domínio está definido nestes pontos:
+**`https://arthuryx06.github.io/sabado-com-proposito/`**
+
+Esse endereço está definido nestes pontos:
 
 | Onde | O que conferir |
 |---|---|
@@ -124,18 +126,16 @@ O domínio está definido nestes pontos:
 | `robots.txt` | linha `Sitemap:` |
 | `sitemap.xml` | todas as tags `<loc>` |
 
-Se você decidir usar **outro** domínio, substitua-o em todos os pontos da tabela antes de publicar. Use sempre URLs **absolutas** (`https://`) nas imagens sociais e no JSON-LD; `assets/images/cover-1200.jpg` precisa estar acessível publicamente no domínio final.
+Use sempre URLs **absolutas** (`https://`) nas imagens sociais e no JSON-LD; `assets/images/cover-1200.jpg` precisa estar publicamente acessível nesse endereço.
 
-### Como configurar o domínio no GitHub Pages
+### Se você comprar um domínio no futuro
 
-1. No registrador do domínio, crie os registros DNS:
-   - `www` → **CNAME** → `SEU_USUARIO.github.io`
+1. Substitua `https://arthuryx06.github.io/sabado-com-proposito` por `https://SEU_DOMINIO.com.br` em todos os pontos da tabela acima.
+2. No registrador, crie:
+   - `www` → **CNAME** → `arthuryx06.github.io`
    - raiz (`@`) → quatro registros **A**: `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
-2. No GitHub, entre em **Settings → Pages → Custom domain**, digite `osabadocomproposito.com.br` (ou `www.osabadocomproposito.com.br`) e salve.
-3. Aguarde a verificação DNS (pode levar algumas horas) e marque **Enforce HTTPS**.
-4. O GitHub cria automaticamente um arquivo `CNAME` na raiz do repositório — não o remova.
-
-> Sem domínio próprio, o endereço será obrigatoriamente `https://SEU_USUARIO.github.io/SEU_REPO/`. Uma organização do GitHub troca seu nome de usuário pelo nome da organização, mas ainda mantém `github.io` na URL.
+3. No GitHub: **Settings → Pages → Custom domain** → digite o domínio → Save → aguarde a verificação → marque **Enforce HTTPS**.
+4. O GitHub cria o arquivo `CNAME` automaticamente; nesse momento, adicione-o ao repositório novamente.
 
 - O `aggregateRating` foi **removido do JSON-LD** por não haver avaliações numéricas reais; só reintroduza com dados verificáveis.
 - A seção **"Depoimentos"** traz os prints reais e autorizados de Andressa, Sofia e Maria. Não acrescente números, estrelas ou relatos inventados.

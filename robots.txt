@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://osabadocomproposito.com.br/sitemap.xml
+Sitemap: https://arthuryx06.github.io/sabado-com-proposito/sitemap.xml
