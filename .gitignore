@@ -1,0 +1,29 @@
+# Arquivos originais pesados (não versionar)
+assets/images/original/
+
+# Referências locais
+_apollo_ref/
+_ref/
+
+# Fontes, PDFs pagos e arquivos de trabalho (NUNCA publicar no site)
+projeto/
+
+# Segredos — nunca versionar
+.env
+.env.*
+*.key
+*.pem
+secrets.*
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+.opencode/
+
+# Logs
+*.log
