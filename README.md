@@ -58,21 +58,23 @@ Os elementos com `data-price`, `data-compare`, `data-installment` e `data-year` 
 ## 3. Funil comercial implementado
 
 1. **Hero** — imagem/capa da família, headline, CTA e selos de confiança.
-2. **Identificação do problema** — rotina, distrações e falta de tradições.
-3. **Apresentação da solução** — benefícios do sábado e checklist.
-4. **Apresentação do produto** — mockups 3D (combo A e combo B).
-5. **Benefícios e transformação** — 4 pilares de mudança.
-6. **Conteúdo completo** — 8 capítulos do guia.
-7. **Materiais extras e bônus** — 6 bônus com valores riscados.
-8. **Para quem é este guia** (`id="para-quem-e"`) — prova social honesta, sem números ou depoimentos inventados.
-9. **Depoimentos** (`id="depoimentos"`) — relatos reais e autorizados de Andressa, Sofia e Maria sobre a experiência com o guia.
-10. **Oferta e preço** — value stack + cartão de preço.
-11. **Garantia e segurança** — 7 dias + selos.
-12. **Perguntas frequentes** — accordion acessível.
-13. **Chamada final para compra**.
-14. **Rodapé** — links legais, política de privacidade e termos de uso.
+2. **Identificação do problema** — rotina, distrações e falta de preparação.
+3. **Quiz de qualificação** (`id="quiz"`) — 4 perguntas, 5 resultados personalizados, 100% no navegador; quebra as objeções de quem já guarda o sábado, de quem está começando, de quem tem crianças e de quem tem rotina corrida.
+4. **Apresentação da solução** — o sábado começa antes do pôr do sol.
+5. **Apresentação do produto** — mockups 3D (combo A e combo B).
+6. **Benefícios e transformação** — decisões práticas que tornam o sábado mais intencional.
+7. **Conteúdo completo** — 8 capítulos do guia.
+8. **Materiais extras incluídos** (`id="bonus"`) — 6 materiais, sem valores inventados.
+9. **Para quem é este guia** (`id="para-quem-e"`) — qualificação do público, sem números ou depoimentos falsos.
+10. **Depoimentos** (`id="depoimentos"`) — relatos reais e autorizados de Andressa, Sofia e Maria, em imagem.
+11. **A autora** (`id="autora"`) — Roberta, 40 anos, adventista do sétimo dia, com foto na igreja e história curta.
+12. **Oferta e preço** — value stack + cartão de preço (R$ 19,90).
+13. **Garantia e segurança** — 7 dias + selos.
+14. **Perguntas frequentes** — accordion acessível.
+15. **Chamada final para compra**.
+16. **Rodapé** — links legais, política de privacidade e termos de uso.
 
-A página passou a ter **14 seções no total**. Além disso: barra fixa de compra no mobile, botão "voltar ao topo" e CTA no cabeçalho.
+A página tem **15 seções `<section>` + rodapé**. Além disso: barra fixa de compra no mobile, botão "voltar ao topo" e CTA no cabeçalho.
 
 ---
 
