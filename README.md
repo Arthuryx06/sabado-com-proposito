@@ -57,24 +57,23 @@ Os elementos com `data-price`, `data-compare`, `data-installment` e `data-year` 
 
 ## 3. Funil comercial implementado
 
-1. **Quiz de qualificação** (`id="quiz"`) — **primeira tela do funil**, 4 perguntas, 5 resultados personalizados, 100% no navegador; quebra as objeções de quem já guarda o sábado, de quem está começando, de quem tem crianças e de quem tem rotina corrida. O visitante é reconhecido antes de ver preço.
-2. **Hero** — imagem/capa da família, headline, CTA "Começar minha preparação →" (de volta ao quiz) e selos de confiança.
-3. **Identificação do problema** — rotina, distrações e falta de preparação.
-4. **Apresentação da solução** — "Veja tudo que o guia vai fazer por você", com base nas respostas do quiz.
-5. **Apresentação do produto** — mockups 3D (combo A e combo B).
-6. **Benefícios e transformação** — decisões práticas que tornam o sábado mais intencional.
-7. **Conteúdo completo** — 8 capítulos do guia.
-8. **Materiais extras incluídos** (`id="bonus"`) — 6 materiais, sem valores inventados.
-9. **Para quem é este guia** (`id="para-quem-e"`) — qualificação do público, sem números ou depoimentos falsos.
-10. **Depoimentos** (`id="depoimentos"`) — relatos reais e autorizados de Andressa, Sofia e Maria, em imagem.
-11. **A autora** (`id="autora"`) — Roberta, 40 anos, adventista do sétimo dia, com foto na igreja e história curta.
-12. **Oferta e preço** — value stack + cartão de preço (R$ 19,90).
-13. **Garantia e segurança** — 7 dias + selos.
-14. **Perguntas frequentes** — accordion acessível.
-15. **Chamada final para compra**.
-16. **Rodapé** — links legais, política de privacidade e termos de uso.
+1. **Hero** — imagem/capa da família, headline, CTA "Quero viver o sábado com propósito" e selos de confiança.
+2. **Identificação do problema** — rotina, distrações e falta de preparação.
+3. **Apresentação da solução** — "O sábado começa antes do pôr do sol."
+4. **Apresentação do produto** — mockups 3D (combo A e combo B).
+5. **Benefícios e transformação** — decisões práticas que tornam o sábado mais intencional.
+6. **Conteúdo completo** — 8 capítulos do guia.
+7. **Materiais extras incluídos** (`id="bonus"`) — 6 materiais, sem valores inventados.
+8. **Para quem é este guia** (`id="para-quem-e"`) — qualificação do público, sem números ou depoimentos falsos.
+9. **Depoimentos** (`id="depoimentos"`) — relatos reais e autorizados de Andressa, Sofia e Maria, em imagem.
+10. **A autora** (`id="autora"`) — Roberta, 40 anos, adventista do sétimo dia, com foto na igreja e história curta.
+11. **Oferta e preço** — value stack + cartão de preço (R$ 19,90).
+12. **Garantia e segurança** — 7 dias + selos.
+13. **Perguntas frequentes** — accordion acessível, com respostas para as objeções clássicas (para mim?, família, privacidade, parcelamento, insatisfação e arrependimento).
+14. **Chamada final para compra**.
+15. **Rodapé** — links legais, política de privacidade e termos de uso.
 
-A página tem **15 seções `<section>` + rodapé**. Além disso: barra fixa de compra no mobile, botão "voltar ao topo" e CTA no cabeçalho.
+A página tem **14 seções `<section>` + rodapé**. Além disso: barra fixa de compra no mobile, botão "voltar ao topo" e CTA no cabeçalho.
 
 ---
 
