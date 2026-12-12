@@ -221,6 +221,202 @@
       </div>
     </section>
 
+    <!-- ===================== 2.1. QUIZ DE QUALIFICAÇÃO ===================== -->
+    <section class="quiz section section--cream" id="quiz" aria-labelledby="quiz-titulo">
+      <div class="container">
+        <div class="quiz__inner">
+
+          <!-- Introdução -->
+          <div class="quiz__step quiz__intro" data-step="intro" tabindex="-1">
+            <span class="eyebrow">Um caminho para a sua família</span>
+            <h2 class="quiz__title" id="quiz-titulo">Antes de continuar, queremos te conhecer melhor</h2>
+            <p class="quiz__lead">Responda algumas perguntas para montarmos um caminho de preparação para a sua família.</p>
+            <p class="quiz__micro quiz__micro--top">🔒 Suas respostas ficam nesta página: nada é enviado nem salvo. São só 4 perguntas.</p>
+            <div class="quiz__acoes">
+              <button class="btn btn--gold" type="button" data-next>Começar →</button>
+            </div>
+          </div>
+
+          <!-- Progresso das perguntas -->
+          <div class="quiz__progress" id="quiz-progress" hidden>
+            <p class="quiz__progress-label" id="quiz-progress-label" aria-live="polite">Pergunta 1 de 4</p>
+            <div class="quiz__progress-bar" id="quiz-progress-bar" role="progressbar" aria-labelledby="quiz-progress-label" aria-valuemin="0" aria-valuemax="4" aria-valuenow="1">
+              <span class="quiz__progress-fill" id="quiz-progress-fill"></span>
+            </div>
+          </div>
+
+          <!-- Pergunta 1 -->
+          <div class="quiz__step" data-step="q1" tabindex="-1" hidden>
+            <h2 class="quiz__title">Você guarda o sábado há quanto tempo?</h2>
+            <div class="quiz__opcoes">
+              <label class="quiz__opcao">
+                <input type="radio" name="q1" value="recente">
+                <span class="quiz__opcao-texto">Comecei recentemente</span>
+              </label>
+              <label class="quiz__opcao">
+                <input type="radio" name="q1" value="anos">
+                <span class="quiz__opcao-texto">Há alguns anos</span>
+              </label>
+              <label class="quiz__opcao">
+                <input type="radio" name="q1" value="nascenca">
+                <span class="quiz__opcao-texto">Sou adventista de nascença</span>
+              </label>
+              <label class="quiz__opcao">
+                <input type="radio" name="q1" value="aprendendo">
+                <span class="quiz__opcao-texto">Ainda estou aprendendo a guardar</span>
+              </label>
+            </div>
+            <div class="quiz__acoes">
+              <button class="btn btn--gold" type="button" data-next>Continuar →</button>
+            </div>
+          </div>
+
+          <!-- Transição 1 -->
+          <div class="quiz__step quiz__transition" data-step="t1" tabindex="-1" aria-live="polite" hidden>
+            <p class="quiz__transition-text" data-transition></p>
+            <div class="quiz__acoes">
+              <button class="btn btn--gold" type="button" data-next>Continuar →</button>
+            </div>
+          </div>
+
+          <!-- Pergunta 2 -->
+          <div class="quiz__step" data-step="q2" tabindex="-1" hidden>
+            <h2 class="quiz__title">Quem mais vive o sábado com você?</h2>
+            <div class="quiz__opcoes">
+              <label class="quiz__opcao">
+                <input type="radio" name="q2" value="criancas">
+                <span class="quiz__opcao-texto">Tenho crianças em casa</span>
+              </label>
+              <label class="quiz__opcao">
+                <input type="radio" name="q2" value="casal">
+                <span class="quiz__opcao-texto">É só eu e meu cônjuge</span>
+              </label>
+              <label class="quiz__opcao">
+                <input type="radio" name="q2" value="sozinho">
+                <span class="quiz__opcao-texto">Moro sozinha / só adultos em casa</span>
+              </label>
+              <label class="quiz__opcao">
+                <input type="radio" name="q2" value="visitantes">
+                <span class="quiz__opcao-texto">Parentes e amigos se juntam</span>
+              </label>
+            </div>
+            <div class="quiz__acoes">
+              <button class="btn btn--gold" type="button" data-next>Continuar →</button>
+            </div>
+          </div>
+
+          <!-- Transição 2 -->
+          <div class="quiz__step quiz__transition" data-step="t2" tabindex="-1" aria-live="polite" hidden>
+            <p class="quiz__transition-text" data-transition></p>
+            <div class="quiz__acoes">
+              <button class="btn btn--gold" type="button" data-next>Continuar →</button>
+            </div>
+          </div>
+
+          <!-- Pergunta 3 -->
+          <div class="quiz__step" data-step="q3" tabindex="-1" hidden>
+            <h2 class="quiz__title">O que mais atrapalha o seu sábado?</h2>
+            <div class="quiz__opcoes">
+              <label class="quiz__opcao">
+                <input type="checkbox" name="q3" value="correria">
+                <span class="quiz__opcao-texto">Correria na sexta-feira</span>
+              </label>
+              <label class="quiz__opcao">
+                <input type="checkbox" name="q3" value="telas">
+                <span class="quiz__opcao-texto">Celular e notificações</span>
+              </label>
+              <label class="quiz__opcao">
+                <input type="checkbox" name="q3" value="culto">
+                <span class="quiz__opcao-texto">Culto familiar sem roteiro</span>
+              </label>
+              <label class="quiz__opcao">
+                <input type="checkbox" name="q3" value="seculares">
+                <span class="quiz__opcao-texto">Assuntos seculares ocupando o dia</span>
+              </label>
+            </div>
+            <p class="quiz__micro">Você pode selecionar quantas opções quiser!</p>
+            <div class="quiz__acoes">
+              <button class="btn btn--gold" type="button" data-next>Continuar →</button>
+            </div>
+          </div>
+
+          <!-- Transição 3 -->
+          <div class="quiz__step quiz__transition" data-step="t3" tabindex="-1" aria-live="polite" hidden>
+            <p class="quiz__transition-text" data-transition></p>
+            <div class="quiz__acoes">
+              <button class="btn btn--gold" type="button" data-next>Continuar →</button>
+            </div>
+          </div>
+
+          <!-- Pergunta 4 -->
+          <div class="quiz__step" data-step="q4" tabindex="-1" hidden>
+            <h2 class="quiz__title">O que você espera encontrar no guia?</h2>
+            <div class="quiz__opcoes">
+              <label class="quiz__opcao">
+                <input type="radio" name="q4" value="passo">
+                <span class="quiz__opcao-texto">Um passo a passo prático</span>
+              </label>
+              <label class="quiz__opcao">
+                <input type="radio" name="q4" value="pdf">
+                <span class="quiz__opcao-texto">Um PDF para ler e imprimir</span>
+              </label>
+              <label class="quiz__opcao">
+                <input type="radio" name="q4" value="criancas">
+                <span class="quiz__opcao-texto">Ideias para as crianças participarem</span>
+              </label>
+              <label class="quiz__opcao">
+                <input type="radio" name="q4" value="extras">
+                <span class="quiz__opcao-texto">Saber o que vem junto com o guia</span>
+              </label>
+            </div>
+            <div class="quiz__acoes">
+              <button class="btn btn--gold" type="button" data-next>Ver meu caminho →</button>
+            </div>
+          </div>
+
+          <!-- Transição 4 -->
+          <div class="quiz__step quiz__transition" data-step="t4" tabindex="-1" aria-live="polite" hidden>
+            <p class="quiz__transition-text" data-transition></p>
+            <div class="quiz__acoes">
+              <button class="btn btn--gold" type="button" data-next>Continuar →</button>
+            </div>
+          </div>
+
+          <!-- Analisando -->
+          <div class="quiz__step quiz__analisando" data-step="analisando" tabindex="-1" aria-live="polite" hidden>
+            <h2 class="quiz__title">Analisando suas respostas...</h2>
+            <ul class="quiz__analise-lista">
+              <li>Lendo o que você já vive</li>
+              <li>Escolhendo o caminho para a sua família</li>
+              <li>Separando os roteiros da sexta, do culto e do encerramento</li>
+              <li>Montando sua recomendação</li>
+            </ul>
+            <div class="quiz__analyzing-bar" id="quiz-analyzing-bar" role="progressbar" aria-label="Analisando suas respostas" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+              <span class="quiz__analyzing-fill" id="quiz-analyzing-fill"></span>
+            </div>
+            <span class="quiz__analyzing-pct" id="quiz-analyzing-pct" aria-live="off">0%</span>
+            <p class="quiz__analisando-pe">Só mais um instante.</p>
+          </div>
+
+          <!-- Resultado -->
+          <div class="quiz__step quiz__resultado" data-step="resultado" tabindex="-1" hidden>
+            <h2 class="quiz__title">Pronto: este é o seu caminho.</h2>
+            <h3 id="result-headline"></h3>
+            <p id="result-texto"></p>
+            <div class="quiz__acoes">
+              <a class="btn btn--gold" id="result-cta" href="#oferta"></a>
+            </div>
+            <p class="quiz__link-wrap"><a class="quiz__resultado-link" href="#oferta">Ver tudo o que está incluído →</a></p>
+            <p class="quiz__resultado-micro">🔒 Acesso ao guia liberado após a confirmação do pagamento · Checkout pela Cakto · Garantia de 7 dias</p>
+            <div class="quiz__acoes quiz__acoes--restart">
+              <button class="quiz__restart" type="button" data-restart>← Refazer respostas</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
     <!-- ===================== 3. SOLUÇÃO ===================== -->
     <section class="section section--cream solution" id="solucao">
       <div class="container">
@@ -488,7 +684,7 @@
       </div>
 
       <div class="wave-divider" aria-hidden="true">
-        <svg viewBox="0 0 1440 90" preserveAspectRatio="none"><path d="M0,50 C240,0 480,90 720,60 C960,30 1200,0 1440,50 L1440,90 L0,90 Z" fill="#F5EDD9"/></svg>
+        <svg viewBox="0 0 1440 90" preserveAspectRatio="none"><path d="M0,50 C240,0 480,90 720,60 C960,30 1200,0 1440,50 L1440,90 L0,90 Z" fill="#FBF6E9"/></svg>
       </div>
     </section>
 
@@ -521,6 +717,32 @@
             <figcaption>Maria · toque para ampliar</figcaption>
           </figure>
         </div>
+      </div>
+    </section>
+
+    <!-- ===================== 8.2 A AUTORA ===================== -->
+    <section class="section section--cream2" id="autora">
+      <div class="container">
+        <div class="solution__grid reveal">
+          <figure class="solution__media reveal">
+            <img src="assets/images/roberta-igreja.jpg" width="800" height="1067" loading="lazy" decoding="async"
+                 alt="Roberta, 40 anos, pregando na igreja com a Bíblia aberta e o símbolo adventista ao fundo">
+          </figure>
+          <div class="solution__copy reveal">
+            <span class="eyebrow">Quem escreveu este guia</span>
+            <h2 class="section__title">O coração por trás deste guia</h2>
+            <p class="solution__text">Roberta, 40 anos, é membro da Igreja Adventista do Sétimo Dia. Movida pela fé em Jesus Cristo e pelo amor à Palavra de Deus, dedica sua vida a compartilhar mensagens de esperança que fortalecem a fé e aproximam pessoas e lares do Criador. Sua missão é inspirar famílias a viver em comunhão, propósito e intimidade com Deus, praticando os princípios bíblicos no dia a dia e valorizando o santo sábado como dia de adoração, descanso e encontro com o Senhor. Foi pensando em lares como o seu que ela escreveu cada página deste guia.</p>
+            <p class="testimonial__author">
+              <strong>Com carinho, Roberta</strong>
+              <span>Membro da Igreja Adventista do Sétimo Dia</span>
+            </p>
+            <a class="btn btn--gold btn--lg" href="#oferta">Quero receber o guia</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="wave-divider" aria-hidden="true">
+        <svg viewBox="0 0 1440 90" preserveAspectRatio="none"><path d="M0,45 C240,95 480,5 720,35 C960,65 1200,95 1440,45 L1440,90 L0,90 Z" fill="#F5EDD9"/></svg>
       </div>
     </section>
 
@@ -732,5 +954,6 @@
 
   <script src="js/config.js"></script>
   <script src="js/main.js"></script>
+  <script src="js/quiz.js"></script>
 </body>
 </html>
