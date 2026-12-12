@@ -57,27 +57,27 @@
       'familia-criancas': {
         headline: 'O sábado pode ser a lição mais bonita que as crianças aprendem.',
         texto: 'Quando os pequenos participam do culto de recepção, o dia deixa de ser só uma regra e vira memória em família. O guia traz leituras breves, orações e ideias simples para envolvê-los na preparação da sexta e no pôr do sol.',
-        cta: 'Quero preparar minha família'
+        cta: 'Ver o que o guia faz por você →'
       },
       iniciante: {
         headline: 'Você não precisa saber tudo para começar a guardar o sábado com propósito.',
         texto: 'O guia começa pelo significado bíblico do sábado e caminha com você passo a passo: preparar o coração, organizar a sexta e receber o dia ao pôr do sol. Sem pressupostos, sem exigência de experiência.',
-        cta: 'Quero viver o sábado com propósito'
+        cta: 'Ver o que o guia faz por você →'
       },
       'longa-data': {
         headline: 'Você já guarda o sábado — agora pode vivê-lo com mais intenção.',
         texto: 'Este não é um material para aprender o que é o sábado. É um roteiro para organizar a sexta-feira, tornar o culto familiar menos improvisado e cuidar dos momentos que hoje passam despercebidos.',
-        cta: 'Quero viver o sábado com propósito'
+        cta: 'Ver o que o guia faz por você →'
       },
       rotina: {
         headline: 'O sábado começa antes do pôr do sol — e a sexta pode ser sua aliada.',
         texto: 'Não vamos prometer que a semana fica leve. Mas antecipar tarefas, refeições e o momento de recepção ajuda a chegar ao pôr do sol com mais paz e menos correria.',
-        cta: 'Quero preparar minha família'
+        cta: 'Ver o que o guia faz por você →'
       },
       'sem-criancas': {
         headline: 'O culto familiar começa com quem está em casa — mesmo que seja só você.',
         texto: 'Famílias, casais e pessoas que vivem sozinhas também podem preparar o coração e o lar. As seções sobre ensinar as crianças podem ser adaptadas à sua realidade.',
-        cta: 'Quero viver o sábado com propósito'
+        cta: 'Ver o que o guia faz por você →'
       }
     }
   };

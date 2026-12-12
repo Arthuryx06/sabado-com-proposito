@@ -57,10 +57,10 @@ Os elementos com `data-price`, `data-compare`, `data-installment` e `data-year` 
 
 ## 3. Funil comercial implementado
 
-1. **Hero** — imagem/capa da família, headline, CTA e selos de confiança.
-2. **Identificação do problema** — rotina, distrações e falta de preparação.
-3. **Quiz de qualificação** (`id="quiz"`) — 4 perguntas, 5 resultados personalizados, 100% no navegador; quebra as objeções de quem já guarda o sábado, de quem está começando, de quem tem crianças e de quem tem rotina corrida.
-4. **Apresentação da solução** — o sábado começa antes do pôr do sol.
+1. **Quiz de qualificação** (`id="quiz"`) — **primeira tela do funil**, 4 perguntas, 5 resultados personalizados, 100% no navegador; quebra as objeções de quem já guarda o sábado, de quem está começando, de quem tem crianças e de quem tem rotina corrida. O visitante é reconhecido antes de ver preço.
+2. **Hero** — imagem/capa da família, headline, CTA "Começar minha preparação →" (de volta ao quiz) e selos de confiança.
+3. **Identificação do problema** — rotina, distrações e falta de preparação.
+4. **Apresentação da solução** — "Veja tudo que o guia vai fazer por você", com base nas respostas do quiz.
 5. **Apresentação do produto** — mockups 3D (combo A e combo B).
 6. **Benefícios e transformação** — decisões práticas que tornam o sábado mais intencional.
 7. **Conteúdo completo** — 8 capítulos do guia.
